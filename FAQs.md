@@ -1,5 +1,3 @@
-# FAQs
-
 * Cómo se determina a qué área deberá estar asignado un evento?
     - R//Las áreas están predeterminadas por los diferentes lugares
 
